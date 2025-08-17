@@ -1,0 +1,18 @@
+@model Tarea_5.Models.Planta
+
+<div class="container mt-4">
+    <h2>@Model.Nombre</h2>
+    <div class="row">
+        <div class="col-md-6">
+            <img src="@Model.Imagen" alt="@Model.Nombre" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-md-6">
+            <p><b>Origen:</b> @Model.Origen</p>
+            <p><b>Especie:</b> @Model.Especie</p>
+            <p><b>Altura Máxima:</b> @Model.Altura_Maxima m</p>
+            <p><b>Notas:</b> @Model.Notas</p>
+            <a href="@Url.Action("Index", "Home")" class="btn btn-secondary mt-2">Volver</a>
+
+        </div>
+    </div>
+</div>
